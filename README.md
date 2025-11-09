@@ -1,6 +1,6 @@
 # Deep-Learning-Breast-Cancer-Detection-Final-Project
 
-## CM3070 Final Project
+## Final Project
 
 This project follows the **3.2 Deep Learning Breast Cancer Detection** template, implementing and critically evaluating a technical system against real-world criteria.  
 
@@ -13,5 +13,5 @@ By applying best practices from deep learning and medical imaging, this project 
 ---
 
 ### Author
-**Soh Yi Jie Gabriel** (220516695)  
+**Soh Yi Jie Gabriel**
 September 2025
